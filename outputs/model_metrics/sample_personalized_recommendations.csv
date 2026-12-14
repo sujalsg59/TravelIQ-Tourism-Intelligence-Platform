@@ -1,0 +1,51 @@
+UserId,Rank,AttractionId,Attraction,AttractionType,AttractionCity,AttractionCountry,RecommendationScore,AverageRating,TotalVisits
+12270,1,749,Tegenungan Waterfall,Waterfalls,Douala,Cameroon,0.662115057738594,3.8962980173482036,2190
+12270,2,737,Tanah Lot Temple,Religious Sites,Douala,Cameroon,0.6186072394081056,4.19845796366709,3352
+12270,3,841,Waterbom Bali,Water Parks,Douala,Cameroon,0.5986225404676672,4.647235036744403,6429
+12270,4,824,Uluwatu Temple,Religious Sites,Douala,Cameroon,0.5585339997677552,4.216802806576605,3359
+12270,5,673,Seminyak Beach,Beaches,Douala,Cameroon,0.4571367272636866,3.8043754538852577,2914
+20503,1,748,Tegalalang Rice Terrace,Points of Interest & Landmarks,Douala,Cameroon,1.0,4.157066789781471,5815
+20503,2,749,Tegenungan Waterfall,Waterfalls,Douala,Cameroon,0.6461192297532915,3.8962980173482036,2190
+20503,3,737,Tanah Lot Temple,Religious Sites,Douala,Cameroon,0.47018575665961776,4.19845796366709,3352
+20503,4,841,Waterbom Bali,Water Parks,Douala,Cameroon,0.4511190044960755,4.647235036744403,6429
+20503,5,824,Uluwatu Temple,Religious Sites,Douala,Cameroon,0.41793886034382816,4.216802806576605,3359
+33150,1,824,Uluwatu Temple,Religious Sites,Douala,Cameroon,1.0,4.216802806576605,3359
+33150,2,640,Sacred Monkey Forest Sanctuary,Nature & Wildlife Areas,Douala,Cameroon,0.767855871629869,4.263309109953142,13198
+33150,3,748,Tegalalang Rice Terrace,Points of Interest & Landmarks,Douala,Cameroon,0.7216329449465528,4.157066789781471,5815
+33150,4,369,Kuta Beach - Bali,Beaches,Douala,Cameroon,0.5460079392108892,3.404641514326462,2765
+33150,5,749,Tegenungan Waterfall,Waterfalls,Douala,Cameroon,0.53650026560018,3.8962980173482036,2190
+64938,1,748,Tegalalang Rice Terrace,Points of Interest & Landmarks,Douala,Cameroon,1.0,4.157066789781471,5815
+64938,2,749,Tegenungan Waterfall,Waterfalls,Douala,Cameroon,0.6564199045157663,3.8962980173482036,2190
+64938,3,737,Tanah Lot Temple,Religious Sites,Douala,Cameroon,0.5085851321898047,4.19845796366709,3352
+64938,4,841,Waterbom Bali,Water Parks,Douala,Cameroon,0.4905130449966015,4.647235036744403,6429
+64938,5,824,Uluwatu Temple,Religious Sites,Douala,Cameroon,0.45102663056274156,4.216802806576605,3359
+54291,1,640,Sacred Monkey Forest Sanctuary,Nature & Wildlife Areas,Douala,Cameroon,1.0,4.263309109953142,13198
+54291,2,737,Tanah Lot Temple,Religious Sites,Douala,Cameroon,0.4497439642135766,4.19845796366709,3352
+54291,3,824,Uluwatu Temple,Religious Sites,Douala,Cameroon,0.386905356249657,4.216802806576605,3359
+54291,4,673,Seminyak Beach,Beaches,Douala,Cameroon,0.3186483876216349,3.8043754538852577,2914
+54291,5,650,Sanur Beach,Beaches,Douala,Cameroon,0.2993845133390254,3.969551282051282,3044
+34545,1,749,Tegenungan Waterfall,Waterfalls,Douala,Cameroon,0.6330056912925469,3.8962980173482036,2190
+34545,2,737,Tanah Lot Temple,Religious Sites,Douala,Cameroon,0.42130044579453574,4.19845796366709,3352
+34545,3,841,Waterbom Bali,Water Parks,Douala,Cameroon,0.4009674098539719,4.647235036744403,6429
+34545,4,824,Uluwatu Temple,Religious Sites,Douala,Cameroon,0.3758156249877631,4.216802806576605,3359
+34545,5,673,Seminyak Beach,Beaches,Douala,Cameroon,0.3235109041740452,3.8043754538852577,2914
+38687,1,824,Uluwatu Temple,Religious Sites,Douala,Cameroon,0.9271920353359623,4.216802806576605,3359
+38687,2,749,Tegenungan Waterfall,Waterfalls,Douala,Cameroon,0.9175094334849568,3.8962980173482036,2190
+38687,3,673,Seminyak Beach,Beaches,Douala,Cameroon,0.5306276305381848,3.8043754538852577,2914
+38687,4,841,Waterbom Bali,Water Parks,Douala,Cameroon,0.5180126443582048,4.647235036744403,6429
+38687,5,650,Sanur Beach,Beaches,Douala,Cameroon,0.48194047109967014,3.969551282051282,3044
+15271,1,748,Tegalalang Rice Terrace,Points of Interest & Landmarks,Douala,Cameroon,1.0,4.157066789781471,5815
+15271,2,737,Tanah Lot Temple,Religious Sites,Douala,Cameroon,0.4155292640261538,4.19845796366709,3352
+15271,3,824,Uluwatu Temple,Religious Sites,Douala,Cameroon,0.35822483777871866,4.216802806576605,3359
+15271,4,841,Waterbom Bali,Water Parks,Douala,Cameroon,0.34056315106606583,4.647235036744403,6429
+15271,5,673,Seminyak Beach,Beaches,Douala,Cameroon,0.3131492669164107,3.8043754538852577,2914
+81619,1,748,Tegalalang Rice Terrace,Points of Interest & Landmarks,Douala,Cameroon,1.0,4.157066789781471,5815
+81619,2,749,Tegenungan Waterfall,Waterfalls,Douala,Cameroon,0.6310849556016437,3.8962980173482036,2190
+81619,3,737,Tanah Lot Temple,Religious Sites,Douala,Cameroon,0.44694097399055616,4.19845796366709,3352
+81619,4,824,Uluwatu Temple,Religious Sites,Douala,Cameroon,0.41041777702935894,4.216802806576605,3359
+81619,5,841,Waterbom Bali,Water Parks,Douala,Cameroon,0.4033908803096369,4.647235036744403,6429
+63602,1,640,Sacred Monkey Forest Sanctuary,Nature & Wildlife Areas,Douala,Cameroon,1.0,4.263309109953142,13198
+63602,2,749,Tegenungan Waterfall,Waterfalls,Douala,Cameroon,0.6951633892440929,3.8962980173482036,2190
+63602,3,737,Tanah Lot Temple,Religious Sites,Douala,Cameroon,0.5301686508733201,4.19845796366709,3352
+63602,4,824,Uluwatu Temple,Religious Sites,Douala,Cameroon,0.47542730993894405,4.216802806576605,3359
+63602,5,673,Seminyak Beach,Beaches,Douala,Cameroon,0.43346226210347033,3.8043754538852577,2914

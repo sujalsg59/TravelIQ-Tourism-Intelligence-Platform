@@ -1,0 +1,60 @@
+{
+    "project": "Tourism Experience Analytics",
+    "task": "Visit Mode Classification",
+    "best_model": "XGBoost",
+    "target": "VisitMode",
+    "features": [
+        "VisitYear",
+        "VisitMonth",
+        "Attraction",
+        "AttractionType",
+        "UserCountry",
+        "UserRegion",
+        "UserContinent",
+        "AttractionCity"
+    ],
+    "numerical_features": [
+        "VisitYear",
+        "VisitMonth"
+    ],
+    "categorical_features": [
+        "Attraction",
+        "AttractionType",
+        "UserCountry",
+        "UserRegion",
+        "UserContinent",
+        "AttractionCity"
+    ],
+    "classes": [
+        "Business",
+        "Couples",
+        "Family",
+        "Friends",
+        "Solo"
+    ],
+    "training_records": 42410,
+    "testing_records": 10520,
+    "training_users": 26824,
+    "testing_users": 6706,
+    "original_cv_macro_f1": 0.27257367601373467,
+    "selected_cv_macro_f1": 0.281177798754791,
+    "selected_parameters": {
+        "model__subsample": 0.8,
+        "model__n_estimators": 250,
+        "model__max_depth": 4,
+        "model__learning_rate": 0.1,
+        "model__colsample_bytree": 0.8
+    },
+    "final_metrics": {
+        "Accuracy": 0.3599809885931559,
+        "BalancedAccuracy": 0.3353783254557049,
+        "MacroPrecision": 0.29381299418787427,
+        "MacroRecall": 0.3353783254557049,
+        "MacroF1": 0.2708634274515349,
+        "WeightedF1": 0.3810896816406052,
+        "LogLoss": 1.4629004001617432
+    },
+    "random_state": 42,
+    "prediction_assumption": "Planned attraction and visit period are known",
+    "probability_note": "Class-weighted model probabilities have not been calibrated"
+}

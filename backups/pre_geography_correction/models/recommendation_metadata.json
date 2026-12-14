@@ -1,0 +1,30 @@
+{
+    "project": "Tourism Experience Analytics",
+    "task": "Personalized Attraction Recommendation",
+    "best_method": "collaborative",
+    "best_hybrid_weights": {
+        "collaborative": 0.6,
+        "content": 0.2,
+        "popularity": 0.2
+    },
+    "total_users": 33530,
+    "total_attractions": 30,
+    "total_interactions": 45275,
+    "validation_users": 1586,
+    "test_users": 1586,
+    "evaluation_method": "Random leave-one-out interaction holdout",
+    "selection_metric": "MAP@5",
+    "final_test_metrics": {
+        "Precision@5": 0.14867591424968474,
+        "Recall@5": 0.7433795712484237,
+        "HitRate@5": 0.7433795712484237,
+        "MAP@5": 0.48218789407314,
+        "NDCG@5": 0.5470269629580138,
+        "CatalogCoverage": 0.8,
+        "EvaluatedUsers": 1586.0
+    },
+    "cold_start_supported": true,
+    "exclude_visited_attractions": true,
+    "deployment_uses_full_history": true,
+    "random_state": 42
+}

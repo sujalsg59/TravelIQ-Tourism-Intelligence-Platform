@@ -1,0 +1,54 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials.json
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+~$*
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Testing and cache files
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Local dependency backup
+requirements_full.txt
+
+# Temporary outputs
+outputs/temp/
+outputs/cache/

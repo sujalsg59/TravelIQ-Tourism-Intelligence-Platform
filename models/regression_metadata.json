@@ -1,0 +1,48 @@
+{
+    "model_name": "XGBoost",
+    "target": "Rating",
+    "features": [
+        "VisitYear",
+        "VisitMonth",
+        "VisitMode",
+        "Attraction",
+        "AttractionType",
+        "UserCountry",
+        "UserRegion",
+        "UserContinent",
+        "AttractionCity",
+        "TouristType"
+    ],
+    "numerical_features": [
+        "VisitYear",
+        "VisitMonth"
+    ],
+    "categorical_features": [
+        "VisitMode",
+        "Attraction",
+        "AttractionType",
+        "UserCountry",
+        "UserRegion",
+        "UserContinent",
+        "AttractionCity",
+        "TouristType"
+    ],
+    "training_records": 42410,
+    "testing_records": 10520,
+    "split_strategy": "GroupShuffleSplit by UserId",
+    "best_parameters": {
+        "model__subsample": 0.8,
+        "model__n_estimators": 300,
+        "model__max_depth": 4,
+        "model__learning_rate": 0.1,
+        "model__colsample_bytree": 0.8
+    },
+    "test_metrics": {
+        "MAE": 0.7097382859585403,
+        "MSE": 0.8089889387532168,
+        "RMSE": 0.8994381239158238,
+        "R2": 0.11135672035278799
+    },
+    "prediction_min": 1,
+    "prediction_max": 5
+}

@@ -1,0 +1,31 @@
+AttractionId,Attraction,AttractionType,TotalVisits,UniqueTourists,AverageRating,PositiveRatingPercentage,PerformanceSegment
+369,Kuta Beach - Bali,Beaches,2765,2571,3.42,52.88,Priority Improvement
+481,Nusa Dua Beach,Beaches,2104,1992,4.28,83.41,Star Attraction
+640,Sacred Monkey Forest Sanctuary,Nature & Wildlife Areas,13198,11487,4.27,84.19,Star Attraction
+650,Sanur Beach,Beaches,3044,2808,3.98,72.34,Priority Improvement
+673,Seminyak Beach,Beaches,2914,2754,3.8,65.58,Priority Improvement
+737,Tanah Lot Temple,Religious Sites,3352,3156,4.19,80.88,Star Attraction
+748,Tegalalang Rice Terrace,Points of Interest & Landmarks,5815,5415,4.16,79.04,Star Attraction
+749,Tegenungan Waterfall,Waterfalls,2190,2152,3.9,68.13,Priority Improvement
+824,Uluwatu Temple,Religious Sites,3359,3183,4.22,82.85,Star Attraction
+841,Waterbom Bali,Water Parks,6429,5605,4.65,95.16,Star Attraction
+877,Balekambang Beach,Beaches,36,36,4.03,69.44,Low Performer
+888,Bromo Tengger Semeru National Park,National Parks,381,381,4.61,93.44,Hidden Gem
+897,Coban Rondo Waterfall,Waterfalls,55,54,3.96,65.45,Low Performer
+913,Goa Cina Beach,Beaches,54,52,4.09,79.63,Low Performer
+920,Jodipan Colorful Village,Neighborhoods,44,43,4.32,84.09,Hidden Gem
+928,Khayangan Reflexology & Massage,Spas,28,28,4.57,92.86,Hidden Gem
+937,Malang City Square,Points of Interest & Landmarks,64,64,3.58,56.25,Low Performer
+947,Mount Semeru Volcano,Volcanos,83,83,4.7,96.39,Hidden Gem
+949,Museum Malang Tempo Doeloe,Speciality Museums,31,31,4.03,77.42,Low Performer
+975,Sempu Island,Nature & Wildlife Areas,53,53,4.21,84.91,Hidden Gem
+1133,Jomblang Cave,Caverns & Caves,135,119,4.5,89.63,Hidden Gem
+1137,Kalibiru National Park,National Parks,130,82,3.85,69.23,Low Performer
+1166,Malioboro Road,Flea & Street Markets,1324,521,3.87,68.35,Low Performer
+1171,Merapi Volcano,Volcanos,2235,855,4.08,75.93,Priority Improvement
+1220,Ramayana Ballet at Prambanan,Ballets,377,224,4.18,79.58,Hidden Gem
+1225,Ratu Boko Temple,Ancient Ruins,204,162,3.94,74.51,Low Performer
+1238,Sewu Temple,Ancient Ruins,377,169,4.12,78.51,Low Performer
+1278,Ullen Sentalu Museum,History Museums,978,477,4.26,84.05,Hidden Gem
+1280,Water Castle (Tamansari),Points of Interest & Landmarks,373,246,3.82,67.29,Low Performer
+1297,Yogyakarta Palace,Historic Sites,798,472,3.54,52.51,Low Performer

@@ -18,6 +18,23 @@ The project integrates the complete data analytics lifecycle, from raw data prep
 
 ---
 
+## 🚀 Live Application
+
+Experience TravelIQ – Tourism Intelligence Platform directly in your browser.
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://traveliq-tourism-intelligence.streamlit.app)
+
+**Live Demo:** [Launch TravelIQ](https://traveliq-tourism-intelligence.streamlit.app)
+
+The deployed application provides interactive tourism analytics,
+attraction performance analysis, machine learning-based rating
+prediction, visit mode classification, personalized recommendations,
+and model performance evaluation.
+
+No local installation is required to explore the live application.
+
+---
+
 ## 🎯 Business Problem
 
 Tourism organizations often face challenges in understanding customer preferences, identifying high-performing attractions, predicting customer satisfaction and providing personalized travel recommendations.
@@ -468,7 +485,7 @@ http://localhost:8501
 - Interactive geographical attraction maps.
 - Automated model retraining.
 - REST API integration.
-- Cloud deployment.
+- Scalable production deployment with automated CI/CD..
 - User authentication and personalized profiles.
 
 ---

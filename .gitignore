@@ -52,3 +52,17 @@ requirements_full.txt
 # Temporary outputs
 outputs/temp/
 outputs/cache/
+
+# Local environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local dependency backups
+requirements_backup.txt
+requirements_full.txt
+
+# Sensitive information
+.env
+.streamlit/secrets.toml
